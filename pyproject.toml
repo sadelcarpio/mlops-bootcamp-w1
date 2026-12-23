@@ -1,0 +1,26 @@
+[project]
+name = "curso-mlops-w1"
+version = "0.1.0"
+description = "Semana 1 - Del notebook al script versionado: predicción de retrasos de vuelos (BTS On-Time Performance)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=3.1.2",
+    "pyarrow>=27.0.0",
+    "scikit-learn>=1.10.0",
+]
+
+# creado automatico con `uv init --package --name flight-delays`
+[build-system]
+requires = ["uv_build>=0.8.0,<0.9.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "flight_delays"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.7.0",
+    "matplotlib>=3.11.2",
+]
