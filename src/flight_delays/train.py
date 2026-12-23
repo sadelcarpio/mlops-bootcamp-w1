@@ -82,7 +82,7 @@ def evaluate(model, X: pd.DataFrame, y: pd.Series, name: str) -> dict:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Entrena el modelo de retrasos")
-    parser.add_argument("--sample", type=int, default=0, help="Usar solo N filas al azar, para pruebas rápidas (0 = todas)")
+    parser.add_argument("--sample", type=int, default=500_000, help="Usar solo N filas al azar, para pruebas rápidas (0 = todas)")
     args = parser.parse_args()
 
     setup_logging()
